@@ -1,3 +1,10 @@
+# Comandos de Git
+- `git add .` → preparar cambios
+- `git commit -m "qué hice"` → guardar foto con mensaje
+- `git push` → subir a GitHub
+
+---
+
 #Bitacora 
 ## 22 nov 2026
 - Aprendí: Que python va de dentro hacia fuera, tambien recorde que las variables se escriben en snake_case, recorde f-string, como almacenar una variable para que el usuario introduzca la informacion y colocar el tipo de dato que tiene que convertir (float, int, string).
@@ -87,3 +94,28 @@ tambien me costo entender el ciclo for pero una vez haciendo ejercicios pude ent
 ### Mañana (vie 2–3 pm)
 - Repaso en frío: programa de listas + las 2 funciones
 - Parte 2: usar calcular_volumen dentro del ciclo de listas
+
+## 27 nov 2026 (viernes)
+- Horario: 17:28–17:56
+- Minutos efectivos: ~25
+- Tema: repaso en frío de funciones + listas
+
+### De memoria
+- Funciones con return y orden (peso, reps): ✅
+- Fórmula de Epley: la consulté (dato del área, no de programación)
+- Olvidé el * en peso * (...) → Python lo toma como llamada a función
+- append con dos diccionarios en lugar de uno
+- serie[peso] sin comillas → KeyError
+
+### Reglas para recordar
+- Multiplicar siempre con *
+- Una serie = UN diccionario: {"peso": peso, "reps": reps}
+- Etiqueta con comillas ('peso'), valor sin comillas (peso)
+
+### Punto débil actual
+- Diccionarios: armarlos y leer claves
+
+### Siguiente sesión
+- Práctica específica de diccionarios
+- Parte 2: usar calcular_volumen y estimar_rm dentro del ciclo
+
