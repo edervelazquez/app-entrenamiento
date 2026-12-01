@@ -1,12 +1,14 @@
-series = int(input("Numero de series: "))
+clientes = [
+    {"nombre": "Pedro", "objetivo": "Fuerza"},
+    {"nombre": "Luis", "objetivo": "Resistencia"},
+]
 
-registro = []
+for cliente in clientes:
+    print(f"{cliente['nombre']}: {cliente['objetivo']}")
 
-for i in range(series):
-    reps = int(input(f"Serie {i + 1} Reps:  "))
-    carga = float(input(f"Serie {i + 1} Peso: "))
 
-    registro.append({"reps": reps, "carga": carga})
+def calcular_volumen(peso, reps):
+    return peso * reps
 
-for serie in registro:
-    print(f"{serie ['reps']} REPS X {serie ['carga']} LBS")
+
+print(calcular_volumen(135, 10))
