@@ -16,4 +16,16 @@ for i in range(series):
     registro.append({"peso": peso, "reps": reps})
 
 for serie in registro:
-    print(f"{serie ['peso']} LBS X {serie ['reps']} REPS")
+    volumen_serie = calcular_volumen(serie["peso"], serie["reps"])
+
+    if serie["reps"] <= 10:
+        rm = estimar_rm(serie["peso"], serie["reps"])
+
+        print(
+            f"{serie ['peso']} LBS X {serie ['reps']} REPS | VOLUMEN: {volumen_serie} | 1RM: {rm:.1f}"
+        )
+
+    else:
+        print(
+            f"{serie ['peso']} LBS X {serie ['reps']} REPS | VOLUMEN: {volumen_serie}"
+        )
