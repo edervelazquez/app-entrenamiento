@@ -119,3 +119,57 @@ tambien me costo entender el ciclo for pero una vez haciendo ejercicios pude ent
 - Práctica específica de diccionarios
 - Parte 2: usar calcular_volumen y estimar_rm dentro del ciclo
 
+## 29 nov 2026 (domingo)
+- Horario: 19:35–20:05
+- Minutos efectivos: ~30
+- Tema: diccionarios (crear, leer, modificar, lista de diccionarios)
+- Sáb 28: día de descanso
+
+### Lo que salió
+- Crear diccionario y leer claves en f-string: ✅
+- Modificar un valor: cliente["objetivo"] = "fuerza" ✅
+- Lista de diccionarios: bien armada ✅
+
+### Errores
+- range(clientes) → range solo con números; para recorrer una lista: for cliente in clientes
+- clientes['nombre'] → la lista no tiene claves; cada ficha sí: cliente['nombre']
+- Pregunté si un diccionario podía guardar varios nombres → no: una ficha = un cliente; varios clientes = lista de fichas
+
+### Reglas para recordar
+- Singular = ficha (cliente), plural = lista (clientes)
+- return solo dentro de funciones
+- Diccionario = fila; claves = columnas; lista de diccionarios = tabla
+
+### Decisiones
+- Guardar textos como objetivo en minúsculas (consistencia para filtrar)
+
+### Mañana
+- Parte 2: usar calcular_volumen y estimar_rm dentro del ciclo de series
+
+### funciones dentro del ciclo ✅
+  - Llamar = nombre + paréntesis + datos: calcular_volumen(serie["peso"], serie["reps"])
+  - Sin paréntesis = solo nombro la herramienta; sin datos = TypeError
+  - else alineado con su if (si se alinea con el for, es for...else)
+- Mañana: repaso SIN pistas + requisito 3 (volumen total)
+
+## 14 dic 2026 (lunes)
+- Horario: 17:50–19:30 (~1h30 efectivas)
+- Retomo tras 6 días sin sesión (2ª pausa larga seguida)
+
+### Repaso
+- En frío: casi nada. Con pistas: salió en 6 min
+- Errores repetidos: ":" dentro de {} en f-strings (2ª vez); print fuera/dentro del ciclo
+
+### Logros
+- Requisito 3: volumen total con acumulador ✅ → Parte 2 completa
+- try/except + while True: pedir_numero(mensaje) ✅ (armada en 3 pasos)
+- Programa de series ya no truena con texto
+
+### Reglas para recordar
+- += (primero la operación, luego el igual). "= +" reemplaza, no suma
+- Atrapar solo el error esperado: except ValueError
+- return dentro del try: entrega y sale del ciclo a la vez
+- Día difícil = 10 min mínimo (repaso + commit). Nunca 6 días en cero
+
+### Pendiente
+- Validar rangos (peso > 0, reps > 0)  

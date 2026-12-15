@@ -6,13 +6,23 @@ def estimar_rm(peso, reps):
     return peso * (1 + reps / 30)
 
 
+def pedir_numero(mensaje):
+
+    while True:
+        try:
+
+            return float(input(mensaje))
+        except ValueError:
+            print("escribe un numero, por ejemplo: 135")
+
+
 volumen_total = 0
-series = int(input("Numero de series: "))
+series = int(pedir_numero("Numero de series: "))
 registro = []
 
 for i in range(series):
-    peso = float(input(f"Serie {i + 1} peso en LBS: "))
-    reps = int(input(f"Serie {i + 1} Reps: "))
+    peso = pedir_numero(f"Serie {i + 1} peso en LBS: ")
+    reps = int(pedir_numero(f"Serie {i + 1} Reps: "))
 
     registro.append({"peso": peso, "reps": reps})
 
