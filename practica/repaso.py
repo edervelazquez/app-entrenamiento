@@ -3,11 +3,12 @@ def calcular_volumen(peso, reps):
 
 
 clientes = [
-    {"nombre": "Juan", "objetivo": "Resistencia"},
-    {"nombre": "Enrique", "objetivo": "Fuerza"},
+    {"nombre": "Joan", "objetivo": "Fuerza"},
+    {"nombre": "Damian", "objetivo": "Hipertrofia"},
 ]
 
 for cliente in clientes:
-    print(f"{cliente['nombre']}: {cliente['objetivo']}")
+    print(f"{cliente ['nombre']}: {cliente['objetivo']}")
+
 
 print(calcular_volumen(135, 10))

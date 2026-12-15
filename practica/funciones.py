@@ -6,6 +6,7 @@ def estimar_rm(peso, reps):
     return peso * (1 + reps / 30)
 
 
+volumen_total = 0
 series = int(input("Numero de series: "))
 registro = []
 
@@ -17,6 +18,7 @@ for i in range(series):
 
 for serie in registro:
     volumen_serie = calcular_volumen(serie["peso"], serie["reps"])
+    volumen_total += volumen_serie
 
     if serie["reps"] <= 10:
         rm = estimar_rm(serie["peso"], serie["reps"])
@@ -29,3 +31,5 @@ for serie in registro:
         print(
             f"{serie ['peso']} LBS X {serie ['reps']} REPS | VOLUMEN: {volumen_serie}"
         )
+
+print(f"VOLUMEN TOTAL: {volumen_total} lbs")
